@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T02:28:14.019Z",
+ "generatedAt": "2026-12-14T07:01:42.449Z",
  "unitsNormalized": {
   "surfHeight": "m",
   "windSpeed": "kmh"
@@ -15,7 +15,7 @@
    "name": "Almagreira",
    "remoteSpotId": "5dea8356fe21a44513cecc3f",
    "sourceKind": "primary",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -26,33 +26,33 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 138,
+   "windKmh": 9.3,
+   "windDirDeg": 124,
    "swells": [
     {
-     "hM": 0.7,
-     "periodS": 11,
-     "dirDeg": 311.6
-    },
-    {
-     "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 343.5
+     "hM": 0.6,
+     "periodS": 10,
+     "dirDeg": 312.3
     },
     {
      "hM": 0.2,
-     "periodS": 8,
-     "dirDeg": 345.2
+     "periodS": 7,
+     "dirDeg": 344
+    },
+    {
+     "hM": 0.2,
+     "periodS": 13,
+     "dirDeg": 264.6
+    },
+    {
+     "hM": 0.2,
+     "periodS": 6,
+     "dirDeg": 343.1
     },
     {
      "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 256.8
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "periodS": 15,
+     "dirDeg": 342.4
     },
     {
      "hM": 0,
@@ -67,7 +67,7 @@
    "name": "Nazaré",
    "remoteSpotId": "58bdfa7882d034001252e3d8",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": null,
    "ratingValue": null,
    "ratingObserved": false,
@@ -78,18 +78,18 @@
    "surfMinM": 0.9,
    "surfMaxM": 1.5,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 131,
+   "windKmh": 5.6,
+   "windDirDeg": 121,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 294
+     "periodS": 10,
+     "dirDeg": 295.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 341
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342.5
     },
     {
      "hM": 0,
@@ -119,28 +119,28 @@
    "name": "São Martinho do Porto",
    "remoteSpotId": "6019e348f121bc152c418dcc",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 138,
+   "windKmh": 9.3,
+   "windDirDeg": 124,
    "swells": [
     {
-     "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 302.7
+     "hM": 0.8,
+     "periodS": 10,
+     "dirDeg": 302.3
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
+     "hM": 0.3,
+     "periodS": 7,
      "dirDeg": 341.3
     },
     {
@@ -171,34 +171,34 @@
    "name": "Foz do Arelho",
    "remoteSpotId": "60185298bf006fc3a6a23cec",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 138,
+   "windKmh": 9.3,
+   "windDirDeg": 124,
    "swells": [
     {
-     "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 305
-    },
-    {
-     "hM": 0.2,
-     "periodS": 8,
-     "dirDeg": 341.1
+     "hM": 0.7,
+     "periodS": 10,
+     "dirDeg": 305.2
     },
     {
      "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 341.4
+     "periodS": 7,
+     "dirDeg": 340.7
+    },
+    {
+     "hM": 0.1,
+     "periodS": 13,
+     "dirDeg": 274.9
     },
     {
      "hM": 0,
@@ -223,34 +223,34 @@
    "name": "Belgas",
    "remoteSpotId": "5dea852e909631442a25348a",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 138,
+   "windKmh": 9.3,
+   "windDirDeg": 124,
    "swells": [
     {
-     "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 305
-    },
-    {
-     "hM": 0.2,
-     "periodS": 8,
-     "dirDeg": 341.1
+     "hM": 0.7,
+     "periodS": 10,
+     "dirDeg": 305.2
     },
     {
      "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 341.4
+     "periodS": 7,
+     "dirDeg": 340.7
+    },
+    {
+     "hM": 0.1,
+     "periodS": 13,
+     "dirDeg": 274.9
     },
     {
      "hM": 0,
@@ -275,7 +275,7 @@
    "name": "Lagide",
    "remoteSpotId": "58bdf3a70cec4200133464f2",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -286,23 +286,28 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
+   "windKmh": 11.1,
    "windDirDeg": 104,
    "swells": [
     {
      "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 296.5
+    },
+    {
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 341.2
+    },
+    {
+     "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 296.9
+     "dirDeg": 336.5
     },
     {
-     "hM": 0.3,
-     "periodS": 8,
-     "dirDeg": 342.6
-    },
-    {
-     "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 345.2
+     "hM": 0.2,
+     "periodS": 5,
+     "dirDeg": 346.9
     },
     {
      "hM": 0,
@@ -311,13 +316,8 @@
     },
     {
      "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 233.1
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "periodS": 13,
+     "dirDeg": 236.9
     }
    ],
    "waterTempC": 16.1,
@@ -327,34 +327,39 @@
    "name": "Baleal",
    "remoteSpotId": "5842041f4e65fad6a7708bc6",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
-    1,
-    2
+    0,
+    1
    ],
-   "surfMinM": 0.3,
-   "surfMaxM": 0.6,
+   "surfMinM": 0,
+   "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 128,
+   "windKmh": 7.4,
+   "windDirDeg": 110,
    "swells": [
     {
      "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 296.5
+    },
+    {
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 341.2
+    },
+    {
+     "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 296.9
+     "dirDeg": 336.5
     },
     {
-     "hM": 0.3,
-     "periodS": 8,
-     "dirDeg": 342.6
-    },
-    {
-     "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 345.2
+     "hM": 0.2,
+     "periodS": 5,
+     "dirDeg": 346.9
     },
     {
      "hM": 0,
@@ -363,13 +368,8 @@
     },
     {
      "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 233.1
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "periodS": 13,
+     "dirDeg": 236.9
     }
    ],
    "waterTempC": 16.1,
@@ -379,7 +379,7 @@
    "name": "Cantinho da Baía",
    "remoteSpotId": "5a1c9e91cbecc0001bb480c8",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -390,33 +390,33 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
+   "windKmh": 11.1,
    "windDirDeg": 104,
    "swells": [
     {
      "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
+     "periodS": 10,
+     "dirDeg": 294.2
     },
     {
      "hM": 0.3,
-     "periodS": 10,
-     "dirDeg": 276.6
-    },
-    {
-     "hM": 0.4,
      "periodS": 7,
-     "dirDeg": 354.2
+     "dirDeg": 357.3
     },
     {
      "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 359.4
+     "dirDeg": 359.5
     },
     {
      "hM": 0.3,
-     "periodS": 14,
-     "dirDeg": 204.8
+     "periodS": 13,
+     "dirDeg": 204.9
+    },
+    {
+     "hM": 0.1,
+     "periodS": 10,
+     "dirDeg": 204.6
     },
     {
      "hM": 0,
@@ -431,7 +431,7 @@
    "name": "Meio da Baía",
    "remoteSpotId": "63a4374bb5c53b335b3eada7",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -442,28 +442,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
+   "windKmh": 11.1,
    "windDirDeg": 104,
    "swells": [
     {
-     "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
+     "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 296.7
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 343.7
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342.5
     },
     {
      "hM": 0.1,
      "periodS": 15,
-     "dirDeg": 341.2
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "dirDeg": 344.2
     },
     {
      "hM": 0,
@@ -472,8 +467,13 @@
     },
     {
      "hM": 0.2,
-     "periodS": 14,
-     "dirDeg": 217.3
+     "periodS": 13,
+     "dirDeg": 220.2
+    },
+    {
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     }
    ],
    "waterTempC": 16.1,
@@ -483,9 +483,9 @@
    "name": "Cerro",
    "remoteSpotId": "603419021b17499cb1135506",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -494,38 +494,38 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
+   "windKmh": 11.1,
    "windDirDeg": 104,
    "swells": [
     {
-     "hM": 0.7,
-     "periodS": 11,
-     "dirDeg": 311.6
-    },
-    {
-     "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 343.5
+     "hM": 0.6,
+     "periodS": 10,
+     "dirDeg": 312.3
     },
     {
      "hM": 0.2,
-     "periodS": 8,
-     "dirDeg": 345.2
+     "periodS": 7,
+     "dirDeg": 344
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.2,
+     "periodS": 6,
+     "dirDeg": 343.1
     },
     {
      "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 256.8
+     "periodS": 15,
+     "dirDeg": 342.4
     },
     {
      "hM": 0,
      "periodS": 0,
      "dirDeg": 0
+    },
+    {
+     "hM": 0.2,
+     "periodS": 13,
+     "dirDeg": 264.6
     }
    ],
    "waterTempC": 16.1,
@@ -535,9 +535,9 @@
    "name": "Molhe Leste",
    "remoteSpotId": "640b9cb14878ebb2521e21fe",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     0,
@@ -546,18 +546,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 128,
+   "windKmh": 7.4,
+   "windDirDeg": 110,
    "swells": [
     {
-     "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 290.8
+     "hM": 0.7,
+     "periodS": 10,
+     "dirDeg": 287.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 231.8
+     "dirDeg": 233
     },
     {
      "hM": 0,
@@ -565,9 +565,9 @@
      "dirDeg": 0
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 337.8
     },
     {
      "hM": 0,
@@ -587,7 +587,7 @@
    "name": "Supertubos",
    "remoteSpotId": "5842041f4e65fad6a7708bc3",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -598,23 +598,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 128,
+   "windKmh": 7.4,
+   "windDirDeg": 110,
    "swells": [
     {
-     "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 290.8
+     "hM": 0.7,
+     "periodS": 10,
+     "dirDeg": 287.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 231.8
+     "dirDeg": 233
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 337.8
     },
     {
      "hM": 0,
@@ -639,7 +639,7 @@
    "name": "Consolação",
    "remoteSpotId": "5a53f6e5a8b6a9001b017369",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -650,23 +650,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 128,
+   "windKmh": 7.4,
+   "windDirDeg": 110,
    "swells": [
     {
-     "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 290.8
+     "hM": 0.7,
+     "periodS": 10,
+     "dirDeg": 287.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 231.8
+     "dirDeg": 233
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 337.8
     },
     {
      "hM": 0,
@@ -691,7 +691,7 @@
    "name": "Praia dos Frades",
    "remoteSpotId": "640b9ccfde81d5e37c0e19a7",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -702,23 +702,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 128,
+   "windKmh": 7.4,
+   "windDirDeg": 110,
    "swells": [
     {
-     "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 290.8
+     "hM": 0.7,
+     "periodS": 10,
+     "dirDeg": 287.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 231.8
+     "dirDeg": 233
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 337.8
     },
     {
      "hM": 0,
@@ -743,34 +743,34 @@
    "name": "Praia Da Areia Branca",
    "remoteSpotId": "640b9cab8284fefad6b169e4",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 128,
+   "windKmh": 7.4,
+   "windDirDeg": 110,
    "swells": [
     {
      "hM": 0.8,
-     "periodS": 11,
-     "dirDeg": 292.6
+     "periodS": 10,
+     "dirDeg": 292.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 236.8
+     "dirDeg": 236
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 342.8
+     "periodS": 5,
+     "dirDeg": 343.2
     },
     {
      "hM": 0,
@@ -795,34 +795,34 @@
    "name": "Praia do Porto Novo",
    "remoteSpotId": "640b9cc3b6d7696d2c94f4a4",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 110,
+   "windKmh": 11.1,
+   "windDirDeg": 104,
    "swells": [
     {
-     "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 295.8
-    },
-    {
-     "hM": 0.1,
-     "periodS": 13,
-     "dirDeg": 242.6
+     "hM": 0.8,
+     "periodS": 10,
+     "dirDeg": 296
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 345.5
+     "periodS": 13,
+     "dirDeg": 243.3
+    },
+    {
+     "hM": 0.2,
+     "periodS": 5,
+     "dirDeg": 344.3
     },
     {
      "hM": 0,
@@ -847,34 +847,34 @@
    "name": "Praia de Santa Rita",
    "remoteSpotId": "640b9cbdde81d582c90e15b1",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 110,
+   "windKmh": 11.1,
+   "windDirDeg": 104,
    "swells": [
     {
-     "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 295.8
-    },
-    {
-     "hM": 0.1,
-     "periodS": 13,
-     "dirDeg": 242.6
+     "hM": 0.8,
+     "periodS": 10,
+     "dirDeg": 296
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 345.5
+     "periodS": 13,
+     "dirDeg": 243.3
+    },
+    {
+     "hM": 0.2,
+     "periodS": 5,
+     "dirDeg": 344.3
     },
     {
      "hM": 0,
@@ -899,9 +899,9 @@
    "name": "Santa Cruz",
    "remoteSpotId": "584204204e65fad6a77099d9",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -910,23 +910,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 110,
+   "windKmh": 11.1,
+   "windDirDeg": 104,
    "swells": [
     {
-     "hM": 1,
-     "periodS": 11,
-     "dirDeg": 299.2
+     "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 298.4
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 347.1
+     "periodS": 7,
+     "dirDeg": 345.2
     },
     {
-     "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 230.8
+     "hM": 0.2,
+     "periodS": 13,
+     "dirDeg": 234.4
     },
     {
      "hM": 0,
@@ -951,7 +951,7 @@
    "name": "Praia Formosa",
    "remoteSpotId": "640b9cb745190568fce06ecf",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -962,23 +962,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 110,
+   "windKmh": 11.1,
+   "windDirDeg": 104,
    "swells": [
     {
-     "hM": 1,
-     "periodS": 11,
-     "dirDeg": 299.2
-    },
-    {
-     "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 230.8
+     "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 298.4
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 347.1
+     "periodS": 13,
+     "dirDeg": 234.4
+    },
+    {
+     "hM": 0.2,
+     "periodS": 7,
+     "dirDeg": 345.2
     },
     {
      "hM": 0,
@@ -1003,9 +1003,9 @@
    "name": "Praia das Amoeiras",
    "remoteSpotId": "640b9cd4606c45f75af464c9",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1014,23 +1014,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 110,
+   "windKmh": 11.1,
+   "windDirDeg": 104,
    "swells": [
     {
-     "hM": 1,
-     "periodS": 11,
-     "dirDeg": 299.2
+     "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 298.4
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 347.1
+     "periodS": 7,
+     "dirDeg": 345.2
     },
     {
-     "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 230.8
+     "hM": 0.2,
+     "periodS": 13,
+     "dirDeg": 234.4
     },
     {
      "hM": 0,
@@ -1055,9 +1055,9 @@
    "name": "Praia Azul",
    "remoteSpotId": "584204204e65fad6a77096b9",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1066,23 +1066,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
-     "hM": 1,
-     "periodS": 11,
-     "dirDeg": 299.2
+     "hM": 0.9,
+     "periodS": 10,
+     "dirDeg": 298.4
     },
     {
      "hM": 0.2,
-     "periodS": 6,
-     "dirDeg": 347.1
+     "periodS": 7,
+     "dirDeg": 345.2
     },
     {
-     "hM": 0.1,
-     "periodS": 14,
-     "dirDeg": 230.8
+     "hM": 0.2,
+     "periodS": 13,
+     "dirDeg": 234.4
     },
     {
      "hM": 0,
@@ -1107,9 +1107,9 @@
    "name": "Praia Porto Chão",
    "remoteSpotId": "640b9cc9b6d769875694f5de",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1118,23 +1118,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 298.8
-    },
-    {
-     "hM": 0.2,
-     "periodS": 5,
-     "dirDeg": 346.2
+     "periodS": 10,
+     "dirDeg": 300.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 240.2
+     "dirDeg": 240.9
+    },
+    {
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     },
     {
      "hM": 0,
@@ -1159,9 +1159,9 @@
    "name": "São Lourenço",
    "remoteSpotId": "5842041f4e65fad6a7708bcb",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1170,23 +1170,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.5
-    },
-    {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 340.8
+     "periodS": 10,
+     "dirDeg": 300.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 225.1
+    },
+    {
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1211,7 +1211,7 @@
    "name": "Coxos",
    "remoteSpotId": "5842041f4e65fad6a7708bc4",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -1222,23 +1222,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.5
-    },
-    {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 340.8
+     "periodS": 10,
+     "dirDeg": 300.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 225.1
+    },
+    {
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1263,7 +1263,7 @@
    "name": "Cave",
    "remoteSpotId": "5d702a08b8be350001890108",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -1274,23 +1274,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.5
-    },
-    {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 340.8
+     "periodS": 10,
+     "dirDeg": 300.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 225.1
+    },
+    {
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1315,7 +1315,7 @@
    "name": "Ribeira D’Ilhas",
    "remoteSpotId": "5842041f4e65fad6a7708bc2",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -1326,23 +1326,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.5
-    },
-    {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 340.8
+     "periodS": 10,
+     "dirDeg": 300.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 225.1
+    },
+    {
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1367,7 +1367,7 @@
    "name": "Reef",
    "remoteSpotId": "5842041f4e65fad6a7708bc1",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -1378,23 +1378,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.5
+     "periodS": 10,
+     "dirDeg": 300.8
     },
     {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 340.8
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 225.1
     },
     {
      "hM": 0,
@@ -1419,9 +1419,9 @@
    "name": "Pedra Branca",
    "remoteSpotId": "584204204e65fad6a77096ae",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1430,23 +1430,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.5
-    },
-    {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 340.8
+     "periodS": 10,
+     "dirDeg": 300.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 225.1
+    },
+    {
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1471,9 +1471,9 @@
    "name": "Matadouro",
    "remoteSpotId": "64bbfc3868c6112c8d112deb",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1482,28 +1482,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297.2
+     "periodS": 10,
+     "dirDeg": 296.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 226.6
+     "dirDeg": 227.4
     },
     {
      "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 341
+     "dirDeg": 343.2
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1523,7 +1523,7 @@
    "name": "Praia do Sul",
    "remoteSpotId": "5fb2c2da7057d993d9d2caa3",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -1534,28 +1534,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297.2
-    },
-    {
-     "hM": 0.3,
-     "periodS": 7,
-     "dirDeg": 341
+     "periodS": 10,
+     "dirDeg": 296.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 226.6
+     "dirDeg": 227.4
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 343.2
+    },
+    {
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1575,7 +1575,7 @@
    "name": "Praia da Baleia",
    "remoteSpotId": "640b9ce1606c453dd8f4675f",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -1586,28 +1586,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297.2
+     "periodS": 10,
+     "dirDeg": 296.6
     },
     {
      "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 341
+     "dirDeg": 343.2
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 226.6
+     "dirDeg": 227.4
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1627,9 +1627,9 @@
    "name": "Foz do Lizandro",
    "remoteSpotId": "5842041f4e65fad6a7708bbd",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1638,28 +1638,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297.2
+     "periodS": 10,
+     "dirDeg": 296.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 226.6
+     "dirDeg": 227.4
     },
     {
      "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 341
+     "dirDeg": 343.2
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1679,7 +1679,7 @@
    "name": "São Julião",
    "remoteSpotId": "640b9cda4878ebfad81e2b72",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -1690,28 +1690,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297.2
+     "periodS": 10,
+     "dirDeg": 296.6
     },
     {
      "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 341
+     "dirDeg": 343.2
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 226.6
+     "dirDeg": 227.4
     },
     {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.1,
+     "periodS": 11,
+     "dirDeg": 330
     },
     {
      "hM": 0,
@@ -1731,7 +1731,7 @@
    "name": "Praia da Vigia",
    "remoteSpotId": "640b9ce6b6d769df0b94fc57",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -1742,23 +1742,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.7
+     "periodS": 10,
+     "dirDeg": 297.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 341.3
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 343.4
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 229.8
+     "dirDeg": 232.2
     },
     {
      "hM": 0,
@@ -1783,34 +1783,29 @@
    "name": "Praia da Samarra",
    "remoteSpotId": "640b9cec8284fee602b179ab",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 114,
+   "windKmh": 11.1,
+   "windDirDeg": 111,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 296.7
+     "periodS": 10,
+     "dirDeg": 297.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 341.3
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 343.4
     },
     {
      "hM": 0,
@@ -1820,7 +1815,12 @@
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 229.8
+     "dirDeg": 232.2
+    },
+    {
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     },
     {
      "hM": 0,
@@ -1835,9 +1835,9 @@
    "name": "Praia do Magoito",
    "remoteSpotId": "640b9d23e920304216e1ad8e",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1846,23 +1846,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 294.7
+     "periodS": 10,
+     "dirDeg": 295.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 339
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 230.7
+     "dirDeg": 233.7
     },
     {
      "hM": 0,
@@ -1887,29 +1887,29 @@
    "name": "Praia da Aguda",
    "remoteSpotId": "640b9d2f606c45858af4797d",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
-     "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 288
+     "hM": 0.8,
+     "periodS": 10,
+     "dirDeg": 290.5
     },
     {
-     "hM": 0.2,
-     "periodS": 5,
-     "dirDeg": 333
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     },
     {
      "hM": 0,
@@ -1939,9 +1939,9 @@
    "name": "Praia dos Moleiros",
    "remoteSpotId": "640b9d364519057849e08ba2",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -1950,23 +1950,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 294.7
+     "periodS": 10,
+     "dirDeg": 295.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 339
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 230.7
+     "dirDeg": 233.7
     },
     {
      "hM": 0,
@@ -1991,9 +1991,9 @@
    "name": "Praia das Maçãs",
    "remoteSpotId": "601853a64071addd994eeb43",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -2002,23 +2002,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 294.7
+     "periodS": 10,
+     "dirDeg": 295.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 339
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 230.7
+     "dirDeg": 233.7
     },
     {
      "hM": 0,
@@ -2043,9 +2043,9 @@
    "name": "Praia Pequena",
    "remoteSpotId": "584204214e65fad6a7709d28",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -2054,23 +2054,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 294.7
+     "periodS": 10,
+     "dirDeg": 295.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 339
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 230.7
+     "dirDeg": 233.7
     },
     {
      "hM": 0,
@@ -2095,9 +2095,9 @@
    "name": "Praia Grande",
    "remoteSpotId": "5842041f4e65fad6a7708e62",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -2106,28 +2106,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 290.2
+     "periodS": 10,
+     "dirDeg": 290.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 233.6
-    },
-    {
-     "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 337
+     "dirDeg": 233.4
     },
     {
      "hM": 0.2,
      "periodS": 7,
-     "dirDeg": 337.1
+     "dirDeg": 334.5
+    },
+    {
+     "hM": 0.2,
+     "periodS": 5,
+     "dirDeg": 344.7
     },
     {
      "hM": 0,
@@ -2147,9 +2147,9 @@
    "name": "Praia da Adraga",
    "remoteSpotId": "640b9d054878eb35041e35bb",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -2158,23 +2158,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 294.7
+     "periodS": 10,
+     "dirDeg": 295.6
     },
     {
-     "hM": 0.4,
-     "periodS": 8,
-     "dirDeg": 339
+     "hM": 0.3,
+     "periodS": 7,
+     "dirDeg": 342
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 230.7
+     "dirDeg": 233.7
     },
     {
      "hM": 0,
@@ -2199,9 +2199,9 @@
    "name": "Praia da Ursa",
    "remoteSpotId": "640b9d174519050958e08490",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
-   "rating": "FAIR",
-   "ratingValue": 3,
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
+   "rating": "POOR_TO_FAIR",
+   "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
     2,
@@ -2210,28 +2210,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 290.2
-    },
-    {
-     "hM": 0.3,
-     "periodS": 6,
-     "dirDeg": 337
-    },
-    {
-     "hM": 0.2,
-     "periodS": 13,
-     "dirDeg": 233.6
+     "periodS": 10,
+     "dirDeg": 290.6
     },
     {
      "hM": 0.2,
      "periodS": 7,
-     "dirDeg": 337.1
+     "dirDeg": 334.5
+    },
+    {
+     "hM": 0.2,
+     "periodS": 13,
+     "dirDeg": 233.4
+    },
+    {
+     "hM": 0.2,
+     "periodS": 5,
+     "dirDeg": 344.7
     },
     {
      "hM": 0,
@@ -2251,7 +2251,7 @@
    "name": "Praia do Abano",
    "remoteSpotId": "640b9d3cde81d5160a0e323b",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -2262,28 +2262,28 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
-     "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 288
+     "hM": 0.8,
+     "periodS": 10,
+     "dirDeg": 290.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 214.2
+     "dirDeg": 216.4
     },
     {
      "hM": 0.2,
      "periodS": 5,
-     "dirDeg": 336.9
+     "dirDeg": 333.7
     },
     {
-     "hM": 0.2,
-     "periodS": 8,
-     "dirDeg": 338.9
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     },
     {
      "hM": 0,
@@ -2303,7 +2303,7 @@
    "name": "Praia Do Guincho",
    "remoteSpotId": "5842041f4e65fad6a7708e64",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -2314,28 +2314,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297
+     "periodS": 10,
+     "dirDeg": 294.9
     },
     {
      "hM": 0.4,
      "periodS": 8,
-     "dirDeg": 342.4
+     "dirDeg": 344.6
+    },
+    {
+     "hM": 0.2,
+     "periodS": 11,
+     "dirDeg": 338.5
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 214.4
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "dirDeg": 218
     },
     {
      "hM": 0,
@@ -2355,7 +2355,7 @@
    "name": "Praia da Crismina",
    "remoteSpotId": "640b9d42b6d769019f951114",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:13.075Z",
+   "fetchedAt": "2026-12-14T07:01:41.216Z",
    "rating": "FAIR",
    "ratingValue": 3,
    "ratingObserved": false,
@@ -2366,28 +2366,28 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 297
+     "periodS": 10,
+     "dirDeg": 294.9
     },
     {
      "hM": 0.4,
      "periodS": 8,
-     "dirDeg": 342.4
+     "dirDeg": 344.6
+    },
+    {
+     "hM": 0.2,
+     "periodS": 11,
+     "dirDeg": 338.5
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 214.4
-    },
-    {
-     "hM": 0,
-     "periodS": 0,
-     "dirDeg": 0
+     "dirDeg": 218
     },
     {
      "hM": 0,
@@ -2407,7 +2407,7 @@
    "name": "Bicas",
    "remoteSpotId": "640b9cf8606c45e808f46d79",
    "sourceKind": "primary",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -2418,18 +2418,18 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 9.3,
-   "windDirDeg": 60,
+   "windKmh": 14.8,
+   "windDirDeg": 71,
    "swells": [
     {
      "hM": 0.8,
      "periodS": 10,
-     "dirDeg": 283.6
+     "dirDeg": 284.1
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 224.4
+     "dirDeg": 224.2
     },
     {
      "hM": 0,
@@ -2459,7 +2459,7 @@
    "name": "Praia das Moitas",
    "remoteSpotId": "640b9d5a4519050a6ce093ca",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2470,18 +2470,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 57,
+   "windKmh": 16.7,
+   "windDirDeg": 69,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 275.2
+     "dirDeg": 276.4
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 212.1
+     "dirDeg": 214.1
     },
     {
      "hM": 0,
@@ -2511,7 +2511,7 @@
    "name": "Estoril",
    "remoteSpotId": "5842041f4e65fad6a7708e66",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2522,18 +2522,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.3,
-     "periodS": 14,
-     "dirDeg": 204.8
+     "periodS": 13,
+     "dirDeg": 204.9
     },
     {
-     "hM": 0.3,
+     "hM": 0.1,
      "periodS": 10,
-     "dirDeg": 276.6
+     "dirDeg": 204.6
     },
     {
      "hM": 0,
@@ -2542,18 +2542,18 @@
     },
     {
      "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
+     "periodS": 10,
+     "dirDeg": 294.2
     },
     {
-     "hM": 0.4,
+     "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 354.2
+     "dirDeg": 357.3
     },
     {
      "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 359.4
+     "dirDeg": 359.5
     }
    ],
    "waterTempC": 16.1,
@@ -2563,7 +2563,7 @@
    "name": "São Pedro do Estoril",
    "remoteSpotId": "640b9d679b6fab7dac307b39",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2574,18 +2574,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 275.2
+     "dirDeg": 276.4
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 212.1
+     "dirDeg": 214.1
     },
     {
      "hM": 0,
@@ -2615,7 +2615,7 @@
    "name": "Parede",
    "remoteSpotId": "640b9d6db6d769d0c8951b5b",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2626,18 +2626,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 103,
+   "windKmh": 11.1,
+   "windDirDeg": 106,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 275.2
+     "dirDeg": 276.4
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 212.1
+     "dirDeg": 214.1
     },
     {
      "hM": 0,
@@ -2667,29 +2667,29 @@
    "name": "Carcavelos",
    "remoteSpotId": "5842041f4e65fad6a7708bc0",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
-    1,
-    2
+    0,
+    1
    ],
-   "surfMinM": 0.3,
-   "surfMaxM": 0.6,
+   "surfMinM": 0,
+   "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
      "periodS": 10,
-     "dirDeg": 253.1
+     "dirDeg": 254.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 211.2
+     "dirDeg": 213.7
     },
     {
      "hM": 0,
@@ -2719,24 +2719,24 @@
    "name": "Praia de Torre",
    "remoteSpotId": "602d64e1d663ff28d7a951c2",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     0,
-    1
+    0
    ],
    "surfMinM": 0,
-   "surfMaxM": 0.3,
+   "surfMaxM": 0,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -2745,8 +2745,8 @@
     },
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0,
@@ -2771,9 +2771,9 @@
    "name": "Praia da Laje",
    "remoteSpotId": "640b9d10de81d566960e2892",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR",
-   "ratingValue": 1,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "VERY_POOR",
+   "ratingValue": 0,
    "ratingObserved": false,
    "surfRawFt": [
     0,
@@ -2782,13 +2782,13 @@
    "surfMinM": 0,
    "surfMaxM": 0,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -2797,8 +2797,8 @@
     },
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0,
@@ -2823,7 +2823,7 @@
    "name": "Santo Amaro",
    "remoteSpotId": "584204214e65fad6a7709d13",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2834,18 +2834,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
      "periodS": 10,
-     "dirDeg": 253.1
+     "dirDeg": 254.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 211.2
+     "dirDeg": 213.7
     },
     {
      "hM": 0,
@@ -2875,7 +2875,7 @@
    "name": "Paco de Arcos",
    "remoteSpotId": "584204214e65fad6a7709d0c",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2886,18 +2886,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -2927,7 +2927,7 @@
    "name": "Cova Do Vapor",
    "remoteSpotId": "584204204e65fad6a77096ad",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -2938,18 +2938,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.3,
-     "periodS": 14,
-     "dirDeg": 204.8
+     "periodS": 13,
+     "dirDeg": 204.9
     },
     {
-     "hM": 0.3,
+     "hM": 0.1,
      "periodS": 10,
-     "dirDeg": 276.6
+     "dirDeg": 204.6
+    },
+    {
+     "hM": 1,
+     "periodS": 10,
+     "dirDeg": 294.2
     },
     {
      "hM": 0,
@@ -2957,19 +2962,14 @@
      "dirDeg": 0
     },
     {
-     "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
-    },
-    {
-     "hM": 0.4,
+     "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 354.2
+     "dirDeg": 357.3
     },
     {
      "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 359.4
+     "dirDeg": 359.5
     }
    ],
    "waterTempC": 16.1,
@@ -2979,7 +2979,7 @@
    "name": "Praia de Caxias",
    "remoteSpotId": "640b9d60606c45bbe5f4841b",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -2990,18 +2990,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0,
@@ -3031,7 +3031,7 @@
    "name": "Praia da Cruz Quebrada",
    "remoteSpotId": "640b9d294878ebc4c91e3d61",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -3042,18 +3042,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
-    {
-     "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
-    },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
+    },
+    {
+     "hM": 0.5,
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0,
@@ -3083,9 +3083,9 @@
    "name": "São João da Caparica",
    "remoteSpotId": "5dbb587ff387900001fee288",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3094,18 +3094,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -3135,7 +3135,7 @@
    "name": "Marcelino",
    "remoteSpotId": "584204214e65fad6a7709d15",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -3146,23 +3146,23 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
-    },
-    {
-     "hM": 0.3,
-     "periodS": 14,
-     "dirDeg": 204.8
-    },
-    {
-     "hM": 0.3,
      "periodS": 10,
-     "dirDeg": 276.6
+     "dirDeg": 294.2
+    },
+    {
+     "hM": 0.3,
+     "periodS": 13,
+     "dirDeg": 204.9
+    },
+    {
+     "hM": 0.1,
+     "periodS": 10,
+     "dirDeg": 204.6
     },
     {
      "hM": 0,
@@ -3170,14 +3170,14 @@
      "dirDeg": 0
     },
     {
-     "hM": 0.4,
+     "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 354.2
+     "dirDeg": 357.3
     },
     {
      "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 359.4
+     "dirDeg": 359.5
     }
    ],
    "waterTempC": 16.1,
@@ -3187,9 +3187,9 @@
    "name": "Praia do Barbas",
    "remoteSpotId": "584204214e65fad6a7709d16",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3198,18 +3198,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -3239,7 +3239,7 @@
    "name": "Costa da Caparica",
    "remoteSpotId": "5842041f4e65fad6a7708e65",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -3250,18 +3250,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -3291,9 +3291,9 @@
    "name": "Praia da Saude",
    "remoteSpotId": "640b9d48b6d7692692951263",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3302,18 +3302,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -3343,7 +3343,7 @@
    "name": "Praia da Cornelia",
    "remoteSpotId": "5dbf6037eb8ddf00015a883f",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -3354,33 +3354,33 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
-    },
-    {
-     "hM": 0.3,
      "periodS": 10,
-     "dirDeg": 276.6
+     "dirDeg": 294.2
     },
     {
      "hM": 0.3,
-     "periodS": 14,
-     "dirDeg": 204.8
+     "periodS": 13,
+     "dirDeg": 204.9
     },
     {
-     "hM": 0.4,
+     "hM": 0.1,
+     "periodS": 10,
+     "dirDeg": 204.6
+    },
+    {
+     "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 354.2
+     "dirDeg": 357.3
     },
     {
      "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 359.4
+     "dirDeg": 359.5
     },
     {
      "hM": 0,
@@ -3395,9 +3395,9 @@
    "name": "Praia da Rainha",
    "remoteSpotId": "602d65b2c30216a5fdf26598",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3406,18 +3406,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 261.6
+     "periodS": 10,
+     "dirDeg": 262.6
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 200.7
+     "dirDeg": 202.6
     },
     {
      "hM": 0,
@@ -3447,7 +3447,7 @@
    "name": "Castelo",
    "remoteSpotId": "584204204e65fad6a77099d8",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -3458,33 +3458,33 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 1,
-     "periodS": 11,
-     "dirDeg": 296
-    },
-    {
-     "hM": 0.3,
      "periodS": 10,
-     "dirDeg": 276.6
+     "dirDeg": 294.2
     },
     {
      "hM": 0.3,
-     "periodS": 14,
-     "dirDeg": 204.8
+     "periodS": 13,
+     "dirDeg": 204.9
     },
     {
-     "hM": 0.4,
+     "hM": 0.1,
+     "periodS": 10,
+     "dirDeg": 204.6
+    },
+    {
+     "hM": 0.3,
      "periodS": 7,
-     "dirDeg": 354.2
+     "dirDeg": 357.3
     },
     {
      "hM": 0.2,
      "periodS": 11,
-     "dirDeg": 359.4
+     "dirDeg": 359.5
     },
     {
      "hM": 0,
@@ -3499,9 +3499,9 @@
    "name": "Praia do Pescador",
    "remoteSpotId": "640b9d4ede81d58fdf0e363b",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3510,18 +3510,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 283.6
+     "dirDeg": 284.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 214.4
+     "dirDeg": 218.5
     },
     {
      "hM": 0,
@@ -3551,9 +3551,9 @@
    "name": "Praia do Rei",
    "remoteSpotId": "640b9d54de81d5217b0e37a6",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3562,18 +3562,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 283.6
+     "dirDeg": 284.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 214.4
+     "dirDeg": 218.5
     },
     {
      "hM": 0,
@@ -3603,9 +3603,9 @@
    "name": "Fonte da Telha",
    "remoteSpotId": "584204204e65fad6a77099d5",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
-   "rating": "POOR_TO_FAIR",
-   "ratingValue": 2,
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
+   "rating": "POOR",
+   "ratingValue": 1,
    "ratingObserved": false,
    "surfRawFt": [
     1,
@@ -3614,18 +3614,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 3.7,
-   "windDirDeg": 45,
+   "windKmh": 7.4,
+   "windDirDeg": 68,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 283.6
+     "dirDeg": 284.7
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 214.4
+     "dirDeg": 218.5
     },
     {
      "hM": 0,
@@ -3655,7 +3655,7 @@
    "name": "Lagoa de Albufeira",
    "remoteSpotId": "640b9cfe4878eb47751e344d",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -3666,18 +3666,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 25,
+   "windKmh": 11.1,
+   "windDirDeg": 52,
    "swells": [
     {
      "hM": 0.6,
      "periodS": 10,
-     "dirDeg": 278.6
+     "dirDeg": 278.9
     },
     {
      "hM": 0.1,
      "periodS": 13,
-     "dirDeg": 230.7
+     "dirDeg": 232.2
     },
     {
      "hM": 0,
@@ -3707,29 +3707,29 @@
    "name": "Praia dos Lagosteiros",
    "remoteSpotId": "640b9d0be920306c20e1a88f",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:10.294Z",
+   "fetchedAt": "2026-12-14T07:01:38.525Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    1,
-    2
+    2,
+    3
    ],
-   "surfMinM": 0.3,
-   "surfMaxM": 0.6,
+   "surfMinM": 0.6,
+   "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 9.3,
-   "windDirDeg": 60,
+   "windKmh": 14.8,
+   "windDirDeg": 71,
    "swells": [
     {
-     "hM": 0.9,
-     "periodS": 11,
-     "dirDeg": 292.5
+     "hM": 0.8,
+     "periodS": 10,
+     "dirDeg": 292.8
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 212.9
+     "dirDeg": 212.8
     },
     {
      "hM": 0,
@@ -3759,7 +3759,7 @@
    "name": "Portinho da Arrabida",
    "remoteSpotId": "5fd7b854ec6be70e1690dfa5",
    "sourceKind": "primary",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "VERY_POOR",
    "ratingValue": 0,
    "ratingObserved": false,
@@ -3770,13 +3770,13 @@
    "surfMinM": 0,
    "surfMaxM": 0,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 25,
+   "windKmh": 11.1,
+   "windDirDeg": 52,
    "swells": [
     {
      "hM": 0.1,
      "periodS": 13,
-     "dirDeg": 207.2
+     "dirDeg": 207.7
     },
     {
      "hM": 0,
@@ -3785,8 +3785,8 @@
     },
     {
      "hM": 0.1,
-     "periodS": 12,
-     "dirDeg": 255.4
+     "periodS": 10,
+     "dirDeg": 258.3
     },
     {
      "hM": 0,
@@ -3811,7 +3811,7 @@
    "name": "Praia do Pego",
    "remoteSpotId": "591b423c1907e50013cd93cc",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -3822,18 +3822,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 93,
+   "windKmh": 13,
+   "windDirDeg": 90,
    "swells": [
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 278.8
+     "periodS": 10,
+     "dirDeg": 279.5
     },
     {
      "hM": 0.1,
      "periodS": 13,
-     "dirDeg": 236.5
+     "dirDeg": 238.3
     },
     {
      "hM": 0,
@@ -3863,7 +3863,7 @@
    "name": "Sesimbra",
    "remoteSpotId": "640b9cf38284fe0e10b17b6d",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -3874,18 +3874,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 7.4,
-   "windDirDeg": 25,
+   "windKmh": 11.1,
+   "windDirDeg": 52,
    "swells": [
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 208.9
+     "dirDeg": 210.3
     },
     {
      "hM": 0.5,
-     "periodS": 11,
-     "dirDeg": 277.9
+     "periodS": 10,
+     "dirDeg": 279.1
     },
     {
      "hM": 0,
@@ -3915,29 +3915,29 @@
    "name": "Praia do Areão",
    "remoteSpotId": "640b9d86de81d5afbd0e42ee",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    2,
-    3
+    1,
+    2
    ],
-   "surfMinM": 0.6,
-   "surfMaxM": 0.9,
+   "surfMinM": 0.3,
+   "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 57,
+   "windKmh": 16.7,
+   "windDirDeg": 69,
    "swells": [
     {
      "hM": 0.8,
      "periodS": 11,
-     "dirDeg": 291.9
+     "dirDeg": 292
     },
     {
      "hM": 0.1,
      "periodS": 13,
-     "dirDeg": 243.1
+     "dirDeg": 242.3
     },
     {
      "hM": 0,
@@ -3967,7 +3967,7 @@
    "name": "Sines",
    "remoteSpotId": "5842041f4e65fad6a7708e77",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -3978,23 +3978,23 @@
    "surfMinM": 0.6,
    "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 57,
+   "windKmh": 16.7,
+   "windDirDeg": 69,
    "swells": [
     {
-     "hM": 0.6,
+     "hM": 0.8,
      "periodS": 11,
-     "dirDeg": 291.1
-    },
-    {
-     "hM": 0.5,
-     "periodS": 9,
-     "dirDeg": 291.1
+     "dirDeg": 291.3
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 227.9
+     "dirDeg": 227.1
+    },
+    {
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     },
     {
      "hM": 0,
@@ -4019,7 +4019,7 @@
    "name": "Sao Torpes",
    "remoteSpotId": "5a1c9ccecbecc0001bb480c7",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR",
    "ratingValue": 1,
    "ratingObserved": false,
@@ -4030,18 +4030,18 @@
    "surfMinM": 0,
    "surfMaxM": 0.3,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 103,
+   "windKmh": 7.4,
+   "windDirDeg": 107,
    "swells": [
     {
      "hM": 0.7,
      "periodS": 11,
-     "dirDeg": 285.9
+     "dirDeg": 286.3
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 227.7
+     "dirDeg": 226.6
     },
     {
      "hM": 0,
@@ -4071,34 +4071,34 @@
    "name": "Praia da Vieirinha",
    "remoteSpotId": "631e33650a3907c24527bdf6",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
    "surfRawFt": [
-    1,
-    2
+    2,
+    3
    ],
-   "surfMinM": 0.3,
-   "surfMaxM": 0.6,
+   "surfMinM": 0.6,
+   "surfMaxM": 0.9,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 103,
+   "windKmh": 7.4,
+   "windDirDeg": 107,
    "swells": [
     {
-     "hM": 0.6,
+     "hM": 0.8,
      "periodS": 11,
-     "dirDeg": 295
-    },
-    {
-     "hM": 0.5,
-     "periodS": 9,
-     "dirDeg": 290.1
+     "dirDeg": 293.4
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 221.3
+     "dirDeg": 220.4
+    },
+    {
+     "hM": 0,
+     "periodS": 0,
+     "dirDeg": 0
     },
     {
      "hM": 0,
@@ -4123,7 +4123,7 @@
    "name": "Praia do Burrinho",
    "remoteSpotId": "640b9d9d45190561b6e0a415",
    "sourceKind": "nearby",
-   "fetchedAt": "2026-12-14T02:28:11.152Z",
+   "fetchedAt": "2026-12-14T07:01:39.689Z",
    "rating": "POOR_TO_FAIR",
    "ratingValue": 2,
    "ratingObserved": false,
@@ -4134,18 +4134,18 @@
    "surfMinM": 0.3,
    "surfMaxM": 0.6,
    "surfObserved": false,
-   "windKmh": 5.6,
-   "windDirDeg": 75,
+   "windKmh": 7.4,
+   "windDirDeg": 86,
    "swells": [
     {
      "hM": 0.7,
      "periodS": 11,
-     "dirDeg": 285.9
+     "dirDeg": 286.3
     },
     {
      "hM": 0.2,
      "periodS": 13,
-     "dirDeg": 227.7
+     "dirDeg": 226.6
     },
     {
      "hM": 0,
